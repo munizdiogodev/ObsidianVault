@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DATA'S/SQL/OUTER  APPLY x CROSS APPLY.md",
+                "file": "DATA'S/DATABRICKS/SELECT.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "OUTER  APPLY x CROSS APPLY"
+              "title": "SELECT"
             }
           }
         ],
@@ -133,7 +133,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "DATA'S/SQL/OUTER  APPLY x CROSS APPLY.md",
+                "file": "DATA'S/DATABRICKS/SELECT.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -206,6 +206,8 @@
   },
   "active": "41154fe0af027dc9",
   "lastOpenFiles": [
+    "DATA'S/SQL/OUTER  APPLY x CROSS APPLY.md",
+    "DATA'S/DATABRICKS/SELECT.md",
     "DATA'S/PYTHON/USAR FOR DENTRO DE FOR COM O (ZIP).md",
     "DATA'S/PYTHON/MANIPULAR PDF's.md",
     "DATA'S/PYTHON/PANDAS AGRUPAR DADOS.md",
@@ -213,7 +215,6 @@
     "DATA'S/PYTHON/FAZENDO REQUISIÇÃO DE API.md",
     "DATA'S/PYTHON/ARQUIVOS ENV.md",
     "DATA'S/PYTHON/ENGINE PYODBC.md",
-    "DATA'S/SQL/OUTER  APPLY x CROSS APPLY.md",
     "DATA'S/SQL/UNPIVOT E PIVOT.md",
     "DATA'S/SQL/ENCONTRAR TABELA PELO NOME DA COLUNA.md",
     "DATA'S/SQL/DELETER COLUNA.md",
@@ -232,7 +233,6 @@
     "DATA'S/DATABRICKS/ANOTAÇOES.md",
     "DATA'S/DATABRICKS/CASE.md",
     "DATA'S/DATABRICKS/CRIAR SCHEMA E VOLUME NOVO.md",
-    "DATA'S/DATABRICKS/INNER JOIN.md",
     "DATA'S/SANDBOX DE DADOS",
     "DATA'S/DATABRICKS",
     "DATA'S/CODES",
