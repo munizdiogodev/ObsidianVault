@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DATA'S/DATABRICKS/SELECT.md",
+                "file": "DATA'S/PYTHON/PLAYWRIGHT/Sem título.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "SELECT"
+              "title": "Sem título"
             }
           }
         ],
@@ -133,7 +133,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "DATA'S/DATABRICKS/SELECT.md",
+                "file": "DATA'S/PYTHON/PLAYWRIGHT/Sem título.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -206,8 +206,13 @@
   },
   "active": "41154fe0af027dc9",
   "lastOpenFiles": [
-    "DATA'S/SQL/OUTER  APPLY x CROSS APPLY.md",
+    "DATA'S/DATABRICKS/INNER JOIN.md",
+    "DATA'S/DATABRICKS/CRIAR SCHEMA E VOLUME NOVO.md",
+    "DATA'S/DATABRICKS/CASE.md",
+    "DATA'S/PYTHON/PLAYWRIGHT/Sem título.md",
     "DATA'S/DATABRICKS/SELECT.md",
+    "DATA'S/PYTHON/PLAYWRIGHT",
+    "DATA'S/SQL/OUTER  APPLY x CROSS APPLY.md",
     "DATA'S/PYTHON/USAR FOR DENTRO DE FOR COM O (ZIP).md",
     "DATA'S/PYTHON/MANIPULAR PDF's.md",
     "DATA'S/PYTHON/PANDAS AGRUPAR DADOS.md",
@@ -229,10 +234,6 @@
     "Pasted image 20261110105343.png",
     "DATA'S/DATABRICKS/MODELO DE CARREGAR UM CSV.md",
     "DATA'S/DATABRICKS/COPIANDO DADOS DE UM VOLUME PARA OUTRO.md",
-    "DATA'S/DATABRICKS/CONCATENAR.md",
-    "DATA'S/DATABRICKS/ANOTAÇOES.md",
-    "DATA'S/DATABRICKS/CASE.md",
-    "DATA'S/DATABRICKS/CRIAR SCHEMA E VOLUME NOVO.md",
     "DATA'S/SANDBOX DE DADOS",
     "DATA'S/DATABRICKS",
     "DATA'S/CODES",
