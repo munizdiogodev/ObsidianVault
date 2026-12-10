@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DATA'S/PYTHON/PLAYWRIGHT/Conectar em uma navegador + input.md",
+                "file": "DATA'S/PYTHON/PLAYWRIGHT/Conectar em uma navegador + inputar email e senha.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Conectar em uma navegador + input"
+              "title": "Conectar em uma navegador + inputar email e senha"
             }
           }
         ],
@@ -133,7 +133,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "DATA'S/PYTHON/PLAYWRIGHT/Conectar em uma navegador + input.md",
+                "file": "DATA'S/PYTHON/PLAYWRIGHT/Conectar em uma navegador + inputar email e senha.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -209,7 +209,7 @@
     "DATA'S/DATABRICKS/INNER JOIN.md",
     "DATA'S/DATABRICKS/CRIAR SCHEMA E VOLUME NOVO.md",
     "DATA'S/DATABRICKS/CASE.md",
-    "DATA'S/PYTHON/PLAYWRIGHT/Conectar em uma navegador + input.md",
+    "DATA'S/PYTHON/PLAYWRIGHT/Conectar em uma navegador + inputar email e senha.md",
     "DATA'S/DATABRICKS/SELECT.md",
     "DATA'S/PYTHON/PLAYWRIGHT",
     "DATA'S/SQL/OUTER  APPLY x CROSS APPLY.md",
